@@ -1,4 +1,4 @@
-### richard ho
+## richard ho
 - electrical engineering, physics @ university of michigan (graduating spring 2028)
 - president @ michigan quantum computing club
 - neutral atom quantum research @ michigan physics (current)
