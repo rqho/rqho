@@ -1,5 +1,6 @@
-# hi, i'm richard
-- attend the university of michigan studying electrical engineering and math
-- previously quantum computing researcher the at the institute for quantum computing's engineered quantum systems laboratory
-- director of michigan's quantum computing project team
-- avionics engineer for michigan aeronautical science association
+### richard ho
+- electrical engineering, physics @ university of michigan (graduating spring 2028)
+- president @ michigan quantum computing club
+- neutral atom quantum research @ michigan physics (current)
+- superconducting quantum device design @ engineered quantum systems lab (summer 2026)
+- former avionics @ michigan aeronautical science association
